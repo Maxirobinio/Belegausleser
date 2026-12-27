@@ -1,6 +1,6 @@
-# Beleg- & Dokumentenscanner (Gemini API)
+# Beleg- & Dokumentenscanner 
 
-Eine moderne Single-File-Web-App (`beleg-scanner.html`), die Bilder und PDF-Dokumente (z. B. Kassenbons, Rechnungen, Verträge oder Behördenbriefe) über die **Gemini API** ausliest, strukturiert als JSON verarbeitet, in einer Übersichtstabelle darstellt und als **Excel-optimierte CSV-Datei** exportiert.
+Eine moderne Single-File-Web-App (`beleg-scanner.html`), die Bilder und PDF-Dokumente (z. B. Kassenbons, Rechnungen, Verträge oder Behördenbriefe) über die **API** ausliest, strukturiert als JSON verarbeitet, in einer Übersichtstabelle darstellt und als **Excel-optimierte CSV-Datei** exportiert.
 
 > **Hinweis:** Das Projekt ist bewusst als kompakte HTML-Datei ohne Build-Step gehalten – intern jedoch stark abstrahiert (DI-Container, Event-Bus, Middleware-Store, Retry-Logik, Glassmorphism-UI).
 
